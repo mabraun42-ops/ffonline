@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Flight | Vorregistrierung für das Hardcore Anime-Abenteuer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --flyff-blue: #00a8ff;
+            --flyff-dark-blue: #0097e6;
+            --flyff-gold: #fbc531;
+            --flyff-bg: #f5f6fa;
+        }
+        body {
+            background-color: var(--flyff-bg);
+            color: #2f3640;
+            font-family: 'Quicksand', sans-serif;
+            background-image: url('https://www.transparenttextures.com/patterns/cubes.png');
+        }
+        .flyff-title {
+            font-family: 'Fredoka One', cursive;
+            text-shadow: 2px 2px 0px rgba(0,0,0,0.15);
+        }
+        .hero-banner {
+            background: linear-gradient(180deg, #4facfe 0%, #00f2fe 100%);
+            border-bottom: 10px solid var(--flyff-gold);
+            position: relative;
+            overflow: hidden;
+            padding-top: 120px;
+        }
+        .cloud {
+            position: absolute;
+            background: white;
+            border-radius: 50px;
+            opacity: 0.7;
+            animation: float 25s linear infinite;
+        }
+        @keyframes float {
+            from { transform: translateX(-300px); }
+            to { transform: translateX(100vw); }
+        }
+        .nav-link {
+            font-family: 'Fredoka One', cursive;
+            color: white;
+            transition: all 0.2s;
+            letter-spacing: 1px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+        }
+        .nav-link:hover {
+            color: var(--flyff-gold);
+            transform: scale(1.1);
+        }
+        .card-anime {
+            background: white;
+            border: 4px solid #e0e6ed;
+            border-radius: 24px;
+            box-shadow: 0 10px 0px #d1d9e6;
+            transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            overflow: hidden;
+        }
+        .card-anime:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 0px #fbc531;
+            border-color: #fbc531;
+        }
+        .btn-register {
+            background: #4cd137;
+            border-bottom: 8px solid #44bd32;
+            font-family: 'Fredoka One', cursive;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.1s;
+        }
+        .btn-register:hover {
+            background: #4ceb37;
+        }
+        .btn-register:active {
+            transform: translateY(4px);
+            border-bottom-width: 2px;
+        }
+        .permadeath-badge {
+            background: #ff4757;
+            color: white;
+            font-family: 'Fredoka One', cursive;
+            padding: 8px 20px;
+            border-radius: 50px;
+            box-shadow: 0 5px 0px #c0392b;
+            font-size: 0.9rem;
+        }
+        .media-box {
+            width: 100%;
+            height: 280px;
+            background: #f0f4f8;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .media-box img, .media-box video {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            filter: drop-shadow(0 5px 10px rgba(0,0,0,0.1));
+        }
+        .input-style {
+            border: 3px solid #e0e6ed;
+            border-radius: 15px;
+            padding: 12px 20px;
+            font-weight: bold;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        .input-style:focus {
+            border-color: var(--flyff-blue);
+        }
+        .main-logo {
+            width: 320px;
+            height: auto;
+            filter: drop-shadow(0 10px 15px rgba(0,0,0,0.3));
+            transition: transform 0.3s ease;
+        }
+        .main-logo:hover {
+            transform: scale(1.05) rotate(1deg);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Animation von Wolken -->
+    <div class="cloud w-40 h-12 top-20 left-10" style="animation-duration: 30s;"></div>
+    <div class="cloud w-56 h-16 top-60 left-1/4" style="animation-delay: -8s; animation-duration: 40s;"></div>
+    <div class="cloud w-32 h-10 top-32 left-3/4" style="animation-delay: -15s; animation-duration: 35s;"></div>
+
+    <nav class="absolute top-0 left-0 w-full z-50 flex justify-between items-center px-12 py-6">
+        <div class="flex items-center gap-4">
+            <!-- Nav-Logo -->
+            <img src="Gemini_Generated_Image_cs6p2qcs6p2qcs6p.jpg" alt="Final Flight Logo" class="w-12 h-12 rounded-full border-2 border-white shadow-lg">
+            <div class="text-2xl flyff-title text-white italic drop-shadow-md uppercase tracking-tight">FINAL FLIGHT</div>
+        </div>
+        <div class="hidden lg:flex space-x-12">
+            <a href="#" class="nav-link">ÜBERSICHT</a>
+            <a href="#" class="nav-link">KLASSEN</a>
+            <a href="#" class="nav-link">REWARDS</a>
+            <a href="#" class="nav-link text-red-100">BOT-JAGD</a>
+        </div>
+        <div>
+            <button class="bg-white text-sky-500 px-8 py-2 rounded-full font-bold shadow-lg hover:shadow-xl transition-all uppercase text-sm">Registrieren</button>
+        </div>
+    </nav>
+
+    <header class="hero-banner min-h-[850px] flex flex-col justify-center items-center text-center">
+        <div class="relative z-10 flex flex-col items-center">
+            <!-- Logo-Header -->
+            <img src="Gemini_Generated_Image_cs6p2qcs6p2qcs6p.jpg" alt="Final Flight Online" class="main-logo mb-6">
+            
+            <h2 class="text-3xl md:text-4xl text-yellow-300 flyff-title mb-10 drop-shadow-lg uppercase">Eternal Risk</h2>
+            
+            <div class="flex flex-wrap justify-center gap-6 mb-12">
+                <div class="permadeath-badge">💀 HARDCORE PERMADEATH</div>
+                <div class="permadeath-badge" style="background: #3867d6; box-shadow: 0 5px 0px #2548a1;">⚔️ ANTI-BOT SYSTEM</div>
+            </div>
+
+            <div class="bg-white/95 p-8 rounded-[2.5rem] shadow-2xl backdrop-blur-md max-w-lg mx-auto border-4 border-white">
+                <p class="text-gray-600 font-bold mb-6 italic">"Das erste Flyff mit echtem Risiko."</p>
+                <form class="flex flex-col gap-4">
+                    <input type="email" placeholder="Deine E-Mail Adresse" class="input-style text-center" required>
+                    <button type="submit" class="btn-register text-white text-2xl px-10 py-5 rounded-2xl shadow-xl">
+                        JETZT VORREGISTRIEREN
+                    </button>
+                </form>
+                <p class="mt-4 text-[10px] text-gray-400 uppercase tracking-widest font-bold">Limitierte Plätze für die Alpha verfügbar</p>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-0 w-full h-32 bg-gradient-to-t from-[#f5f6fa] to-transparent"></div>
+    </header>
+
+    <section class="max-w-7xl mx-auto py-24 px-8">
+        <div class="text-center mb-20">
+            <h2 class="text-6xl flyff-title text-sky-600 mb-6 uppercase tracking-tighter">Die Helden von Aetheria</h2>
+            <p class="text-2xl text-gray-400 font-bold max-w-2xl mx-auto italic">Wähle weise – in dieser Welt gibt es kein Zurück!</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
+            
+            <!-- Vagrant -->
+            <div class="card-anime text-center">
+                <div class="media-box bg-sky-50">
+                    <img src="image_149da1.jpg" alt="Vagrant" class="object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="flyff-title text-2xl text-gray-700 mb-1 uppercase">Vagrant</h3>
+                    <div class="text-sky-500 font-bold text-sm tracking-widest bg-sky-50 inline-block px-3 py-1 rounded-full uppercase">Level 1 - 15</div>
+                </div>
+            </div>
+
+            <!-- Mercenary -->
+            <div class="card-anime text-center">
+                <div class="media-box">
+                    <video autoplay loop muted playsinline>
+                        <source src="video/mercenary.mp4" type="video/mp4">
+                        [Video: Mercenary Idle]
+                    </video>
+                </div>
+                <div class="p-6">
+                    <h3 class="flyff-title text-2xl text-gray-700 mb-1 uppercase">Mercenary</h3>
+                    <div class="text-red-500 font-bold text-sm tracking-widest bg-red-50 inline-block px-3 py-1 rounded-full uppercase">Nahkampf</div>
+                </div>
+            </div>
+
+            <!-- Mage -->
+            <div class="card-anime text-center">
+                <div class="media-box">
+                    <video autoplay loop muted playsinline>
+                        <source src="video/mage.mp4" type="video/mp4">
+                        [Video: Mage Idle]
+                    </video>
+                </div>
+                <div class="p-6">
+                    <h3 class="flyff-title text-2xl text-gray-700 mb-1 uppercase">Mage</h3>
+                    <div class="text-purple-500 font-bold text-sm tracking-widest bg-purple-50 inline-block px-3 py-1 rounded-full uppercase">Magie</div>
+                </div>
+            </div>
+
+            <!-- Assist -->
+            <div class="card-anime text-center">
+                <div class="media-box">
+                    <video autoplay loop muted playsinline>
+                        <source src="video/assist.mp4" type="video/mp4">
+                        [Video: Assist Idle]
+                    </video>
+                </div>
+                <div class="p-6">
+                    <h3 class="flyff-title text-2xl text-gray-700 mb-1 uppercase">Assist</h3>
+                    <div class="text-emerald-500 font-bold text-sm tracking-widest bg-emerald-50 inline-block px-3 py-1 rounded-full uppercase">Support</div>
+                </div>
+            </div>
+
+            <!-- Acrobat -->
+            <div class="card-anime text-center border-amber-400 border-4">
+                <div class="media-box">
+                    <video autoplay loop muted playsinline>
+                        <source src="video/acrobat.mp4" type="video/mp4">
+                        [Video: Acrobat Idle]
+                    </video>
+                </div>
+                <div class="p-6">
+                    <h3 class="flyff-title text-2xl text-gray-700 mb-1 uppercase">Acrobat</h3>
+                    <div class="text-amber-500 font-bold text-sm tracking-widest bg-amber-50 inline-block px-3 py-1 rounded-full uppercase">Fernkampf</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Bot Hunting Sektion -->
+    <section class="bg-[#00d2ff] py-24 text-white relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-10 flex flex-col md:flex-row items-center gap-20">
+            <div class="flex-1">
+                <h2 class="text-7xl flyff-title mb-8 leading-tight uppercase tracking-tighter italic">Keine Bots,<br>nur Beute!</h2>
+                <div class="bg-white/20 p-8 rounded-3xl border-2 border-white/40 backdrop-blur-md shadow-xl font-bold">
+                    <p class="mb-4 text-xl">In Final Flight sind Bots kein Fehler, sondern ein Feature.</p>
+                </div>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <div class="bg-white p-12 rounded-[3rem] shadow-2xl relative text-[8rem] transform -rotate-12">
+                    🏹
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#2f3640] py-16 text-white text-center">
+        <img src="Gemini_Generated_Image_cs6p2qcs6p2qcs6p.jpg" alt="Final Flight Logo" class="w-24 h-24 rounded-full mx-auto mb-6 opacity-50 grayscale hover:grayscale-0 transition shadow-lg">
+        <div class="flyff-title text-4xl mb-6 text-sky-400 uppercase tracking-widest italic">FINAL FLIGHT</div>
+        <div class="mt-12 text-[10px] opacity-20 tracking-[10px] font-bold uppercase">Permadeath System Active</div>
+    </footer>
+
+</body>
+</html>
